@@ -1,11 +1,6 @@
 krbconf() {
-    if [[ -x /opt/archpkgs/impacket-stable/bin/python3 ]]; then
-        declare -r python=/opt/archpkgs/impacket-stable/bin/python3
-    else
-        declare -r python=python3
-    fi
     declare -x SHELL_PID="$$"
-    declare result="$("${python}" ~/.local/share/impacket-shell-integration/krbconf.py "$@")"
+    declare result="$(~/.local/share/impacket-shell-integration/krbconf.py "$@")"
     if (( $? == 0 )); then
         eval "${result}"
     else

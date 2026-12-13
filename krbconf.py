@@ -1,3 +1,11 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#   "impacket>=0.13.1",
+# ]
+# ///
+#
 from argparse import ArgumentParser, Namespace
 import argparse
 import base64
